@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Gull Rock — a point and click game</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #101623;
+    overflow: hidden;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #stage {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  canvas {
+    display: block;
+    background: #1a2233;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.8);
+    cursor: default;
+  }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="800"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
